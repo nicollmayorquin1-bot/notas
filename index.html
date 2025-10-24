@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>notas</title>
+</head>
+<body>
+    <script>
+        let nombre = prompt("escribe tu nombre");
+        let nota1 = parseFloat(prompt("ingresa tu nota 1(0-5):" ));
+        let nota2 = parseFloat(prompt("ingresa tu nota 2(0-5): "));
+        let nota3 = parseFloat(prompt("ingresa tu nota 3(0-5): "));
+        let promedio = 0;
+        promedio = (nota1 + nota2 + nota3) / 3;
+
+        document.write("evaluador de promedio");
+        document.write("El estudiante " + nombre + " tiene un promedio de " + promedio + "<br>");
+
+
+        if (promedio >= 4.0) {
+            mensaje = "¡Aprobaste con honores! ";
+            document.body.style="green";
+            document.write("¡Aprobaste con honores!");
+        } else if (promedio >= 3.0 && promedio < 4.0) {
+            mensaje = "Aprobado ";
+            document.body.style="green";
+            document.write("Aprobado");
+        } else if (promedio >= 2.0 && promedio < 3.0) {
+            mensaje = "Preocúpate  y esfuérzate más.";
+            document.body.style="orange";
+            document.write("Preocúpate y esfuérzate más.");
+        } else {
+            mensaje = "Reprobaste ";
+            document.body.style="red";
+            document.write("Reprobaste");
+        }
+
+        
+
+    </script>
+</body>
+</html>
